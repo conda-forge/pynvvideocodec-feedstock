@@ -1,5 +1,5 @@
 context:
-  version: "2.2.4"
+  version: "3.0.0"
   cuda_build_string: cuda${{ cuda_compiler_version | version_to_buildstring }}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://api.ngc.nvidia.com/v2/resources/nvidia/pynvvideocodec/versions/v${{ version }}/files/PyNvVideoCodec_${{ version }}.zip
-  sha256: d813fc2e55d7c657f598427b6e4dcebed6ba40789d6263c9b51d480292190ed2
+  sha256: f4fc0de430639c73513f30a097c53b7707d01ad02cabbdbb46f2e8e469c14086
   patches:
     - 0001-use-conda-dependencies.patch
     - 0002-delay-load-windows-cuda-driver.patch
