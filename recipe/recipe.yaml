@@ -37,7 +37,7 @@ requirements:
     - packaging
     - scikit-build
     - numpy
-    - pybind11 >=2.12
+    - pybind11 >=2.13.6
     - dlpack >=0.8
     - cuda-version ${{ cuda_compiler_version }}.*
     - cuda-cudart-dev
